@@ -1,0 +1,10 @@
+{
+  "native": false,
+  "max_packet_size": 0.0,
+  "iox_strategy": 3,
+  "bind_ip": "0.0.0.0",
+  "bind_port": 8067,
+  "video_decoder": "hardware",
+  "mode": "both",
+  "lidar_downsample": 8
+}
